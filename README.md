@@ -4,8 +4,7 @@ A clean, secure, and responsive pharmacy website designed to help medicine shops
 This demo showcases how a professional pharmacy website should look, function, and convert visitors into loyal customers.
 
 🔗 Live Demo
-👉 Website Preview:
-(Your demo link will be added here)
+👉 Website Preview: https://pharmacydemo02.vercel.app/
 
 Viewing the live demo gives pharmacy owners a clear idea of how their digital pharmacy presence will look after full customization.
 
