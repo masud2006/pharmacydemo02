@@ -1,0 +1,835 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CurePharma BD - Trusted Pharmacy in Dhaka</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="responsive.css">
+    <link rel="icon" type="image/x-icon" href="https://img.icons8.com/color/48/000000/medical.png">
+    
+</head>
+<body>
+    <!-- Header & Navigation (unchanged) -->
+    <header class="header">
+        <div class="container">
+            <nav class="navbar">
+                <a href="#" class="logo">
+                    <i class="fas fa-prescription-bottle-alt"></i>
+                    CurePharma <span>BD</span>
+                </a>
+                
+                <div class="nav-menu" id="navMenu">
+                    <a href="#home" class="nav-link active">Home</a>
+                    <a href="#products" class="nav-link">Products</a>
+                    <a href="#categories" class="nav-link">Categories</a>
+                    <a href="#about" class="nav-link">About</a>
+                    <a href="#contact" class="nav-link">Contact</a>
+                </div>
+                
+                <div class="nav-actions">
+                    <a href="tel:+8801758742415" class="call-btn">
+                        <i class="fas fa-phone-alt"></i>
+                        <span>Call For Order</span>
+                    </a>
+                    <div class="cart-icon" id="cartIcon">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span class="cart-count" id="cartCount">0</span>
+                    </div>
+                    <div class="mobile-menu-btn" id="mobileMenuBtn">
+                        <i class="fas fa-bars"></i>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Slider (unchanged) -->
+    <section class="hero" id="home">
+        <div class="hero-slider">
+            <div class="slide active">
+                <div class="slide-content">
+                    <h1>Trusted Pharmacy in Dhaka</h1>
+                    <p>100% Authentic Medicines | Home Delivery | Expert Guidance</p>
+                    <div class="hero-buttons">
+                        <a href="tel:+8801758742415" class="btn-primary">
+                            <i class="fas fa-phone-alt"></i> Call: +8801758742415
+                        </a>
+                        <a href="https://wa.me/8801758742415" target="_blank" class="btn-whatsapp">
+                            <i class="fab fa-whatsapp"></i> WhatsApp Order
+                        </a>
+                    </div>
+                </div>
+                <div class="slide-overlay"></div>
+            </div>
+            
+            <div class="slide">
+                <div class="slide-content">
+                    <h1>Prescription Medicines</h1>
+                    <p>Get genuine prescription medicines with proper guidance from our pharmacists</p>
+                    <div class="hero-buttons">
+                        <a href="tel:+8801758742415" class="btn-primary">
+                            <i class="fas fa-phone-alt"></i> Call For Consultation
+                        </a>
+                        <a href="#prescription" class="btn-secondary">
+                            <i class="fas fa-prescription"></i> Browse Medicines
+                        </a>
+                    </div>
+                </div>
+                <div class="slide-overlay"></div>
+            </div>
+            
+            <div class="slide">
+                <div class="slide-content">
+                    <h1>Free Home Delivery</h1>
+                    <p>Fast and reliable delivery across Dhaka with proper handling of medical products</p>
+                    <div class="hero-buttons">
+                        <a href="tel:+8801758742415" class="btn-primary">
+                            <i class="fas fa-phone-alt"></i> Order Now
+                        </a>
+                        <a href="#contact" class="btn-secondary">
+                            <i class="fas fa-map-marker-alt"></i> Delivery Areas
+                        </a>
+                    </div>
+                </div>
+                <div class="slide-overlay"></div>
+            </div>
+            
+            <div class="slider-controls">
+                <button class="slider-prev"><i class="fas fa-chevron-left"></i></button>
+                <div class="slider-dots">
+                    <span class="dot active"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                </div>
+                <button class="slider-next"><i class="fas fa-chevron-right"></i></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== NEW: Shop by Category Section (with category buttons) ===== -->
+    <section class="categories-section" id="categories">
+        <div class="container">
+            <h2 class="section-title"><i class="fas fa-tags"></i> Shop by Category</h2>
+            <div class="categories-grid">
+                <a href="#prescription" class="category-btn"><i class="fas fa-prescription-bottle-medical"></i><span>Prescription</span></a>
+                <a href="#surgical" class="category-btn"><i class="fas fa-syringe"></i><span>Surgical</span></a>
+                <a href="#otc" class="category-btn"><i class="fas fa-pills"></i><span>OTC</span></a>
+                <a href="#personal-care" class="category-btn"><i class="fas fa-hand-holding-water"></i><span>Personal Care</span></a>
+                <a href="#dental" class="category-btn"><i class="fas fa-tooth"></i><span>Dental</span></a>
+                <a href="#diabetic" class="category-btn"><i class="fas fa-heartbeat"></i><span>Diabetic</span></a>
+                <a href="#supplements" class="category-btn"><i class="fas fa-capsules"></i><span>Supplements</span></a>
+                <a href="#baby-care" class="category-btn"><i class="fas fa-baby"></i><span>Baby Care</span></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Sections (unchanged, all 8 categories) -->
+    <main class="container" id="products">
+        <section class="product-section" id="prescription">
+            <h2 class="section-title">
+                <i class="fas fa-prescription-bottle-medical"></i>
+                Prescription Medicine
+            </h2>
+            <div class="product-grid">
+                <!-- Product 1 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="m.jpg" alt="Medicine">
+                        <div class="product-badge">Prescription</div>
+                    </div>
+                    <h3 class="product-name">Napa Extra 500mg</h3>
+                    <p class="product-desc">Paracetamol Tablet</p>
+                    <div class="product-price">
+                        <span class="price">৳ 2.50</span>
+                        <span class="unit">per tablet</span>
+                    </div>
+                    <button class="add-to-cart" data-id="1" data-name="Napa Extra 500mg" data-price="2.50">
+                        <i class="fas fa-cart-plus"></i> Add to Cart
+                    </button>
+                </div>
+                
+                <!-- Product 2 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="m.jpg" alt="Medicine">
+                        <div class="product-badge">Prescription</div>
+                    </div>
+                    <h3 class="product-name">Ceevit 500mg</h3>
+                    <p class="product-desc">Vitamin C Tablet</p>
+                    <div class="product-price">
+                        <span class="price">৳ 8.00</span>
+                        <span class="unit">per tablet</span>
+                    </div>
+                    <button class="add-to-cart" data-id="2" data-name="Ceevit 500mg" data-price="8.00">
+                        <i class="fas fa-cart-plus"></i> Add to Cart
+                    </button>
+                </div>
+                
+                <!-- Product 3 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="m.jpg" alt="Medicine">
+                        <div class="product-badge">Prescription</div>
+                    </div>
+                    <h3 class="product-name">Esloric 100mg</h3>
+                    <p class="product-desc">Allopurinol Tablet</p>
+                    <div class="product-price">
+                        <span class="price">৳ 12.50</span>
+                        <span class="unit">per tablet</span>
+                    </div>
+                    <button class="add-to-cart" data-id="3" data-name="Esloric 100mg" data-price="12.50">
+                        <i class="fas fa-cart-plus"></i> Add to Cart
+                    </button>
+                </div>
+                
+                <!-- Product 4 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="m.jpg" alt="Medicine">
+                        <div class="product-badge">Prescription</div>
+                    </div>
+                    <h3 class="product-name">Ace 500mg</h3>
+                    <p class="product-desc">Paracetamol Tablet</p>
+                    <div class="product-price">
+                        <span class="price">৳ 2.00</span>
+                        <span class="unit">per tablet</span>
+                    </div>
+                    <button class="add-to-cart" data-id="4" data-name="Ace 500mg" data-price="2.00">
+                        <i class="fas fa-cart-plus"></i> Add to Cart
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <section class="product-section" id="surgical">
+            <h2 class="section-title">
+                <i class="fas fa-syringe"></i>
+                Surgical Product
+            </h2>
+            <div class="product-grid">
+                <!-- Product 1 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="sp.jpg" alt="Surgical">
+                    </div>
+                    <h3 class="product-name">Surgical Mask</h3>
+                    <p class="product-desc">3-Ply Disposable Mask</p>
+                    <div class="product-price">
+                        <span class="price">৳ 120</span>
+                        <span class="unit">pack of 50</span>
+                    </div>
+                    <button class="add-to-cart" data-id="5" data-name="Surgical Mask" data-price="120">
+                        <i class="fas fa-cart-plus"></i> Add to Cart
+                    </button>
+                </div>
+                
+                <!-- Product 2 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="sp.jpg" alt="Surgical">
+                    </div>
+                    <h3 class="product-name">Surgical Gloves</h3>
+                    <p class="product-desc">Latex Free Sterile</p>
+                    <div class="product-price">
+                        <span class="price">৳ 350</span>
+                        <span class="unit">box of 100</span>
+                    </div>
+                    <button class="add-to-cart" data-id="6" data-name="Surgical Gloves" data-price="350">
+                        <i class="fas fa-cart-plus"></i> Add to Cart
+                    </button>
+                </div>
+                
+                <!-- Product 3 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="sp.jpg" alt="Surgical">
+                    </div>
+                    <h3 class="product-name">Bandage Roll</h3>
+                    <p class="product-desc">Elastic Crepe Bandage</p>
+                    <div class="product-price">
+                        <span class="price">৳ 85</span>
+                        <span class="unit">per roll</span>
+                    </div>
+                    <button class="add-to-cart" data-id="7" data-name="Bandage Roll" data-price="85">
+                        <i class="fas fa-cart-plus"></i> Add to Cart
+                    </button>
+                </div>
+                
+                <!-- Product 4 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="sp.jpg" alt="Surgical">
+                    </div>
+                    <h3 class="product-name">First Aid Kit</h3>
+                    <p class="product-desc">45-Piece Comprehensive Kit</p>
+                    <div class="product-price">
+                        <span class="price">৳ 950</span>
+                        <span class="unit">per kit</span>
+                    </div>
+                    <button class="add-to-cart" data-id="8" data-name="First Aid Kit" data-price="950">
+                        <i class="fas fa-cart-plus"></i> Add to Cart
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <section class="product-section" id="otc">
+            <h2 class="section-title">
+                <i class="fas fa-pills"></i>
+                OTC Medicine
+            </h2>
+            <div class="product-grid">
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="om.jpg" alt="OTC">
+                    </div>
+                    <h3 class="product-name">Seclo 20mg</h3>
+                    <p class="product-desc">Antacid Tablet</p>
+                    <div class="product-price">
+                        <span class="price">৳ 15</span>
+                        <span class="unit">per strip</span>
+                    </div>
+                    <button class="add-to-cart" data-id="9" data-name="Seclo 20mg" data-price="15">
+                        <i class="fas fa-cart-plus"></i> Add to Cart
+                    </button>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="om.jpg" alt="OTC">
+                    </div>
+                    <h3 class="product-name">Tuska Syrup</h3>
+                    <p class="product-desc">Cough Syrup 100ml</p>
+                    <div class="product-price">
+                        <span class="price">৳ 120</span>
+                        <span class="unit">per bottle</span>
+                    </div>
+                    <button class="add-to-cart" data-id="10" data-name="Tuska Syrup" data-price="120">
+                        <i class="fas fa-cart-plus"></i> Add to Cart
+                    </button>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="om.jpg" alt="OTC">
+                    </div>
+                    <h3 class="product-name">Histacin</h3>
+                    <p class="product-desc">Allergy Tablet</p>
+                    <div class="product-price">
+                        <span class="price">৳ 5</span>
+                        <span class="unit">per tablet</span>
+                    </div>
+                    <button class="add-to-cart" data-id="11" data-name="Histacin" data-price="5">
+                        <i class="fas fa-cart-plus"></i> Add to Cart
+                    </button>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="om.jpg" alt="OTC">
+                    </div>
+                    <h3 class="product-name">Nasal Spray</h3>
+                    <p class="product-desc">Saline Nasal Spray</p>
+                    <div class="product-price">
+                        <span class="price">৳ 250</span>
+                        <span class="unit">per bottle</span>
+                    </div>
+                    <button class="add-to-cart" data-id="12" data-name="Nasal Spray" data-price="250">
+                        <i class="fas fa-cart-plus"></i> Add to Cart
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <section class="product-section" id="personal-care">
+            <h2 class="section-title">
+                <i class="fas fa-hand-holding-water"></i>
+                Personal Care Products
+            </h2>
+            <div class="product-grid">
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="pp.jpg" alt="Personal Care">
+                    </div>
+                    <h3 class="product-name">Hand Sanitizer</h3>
+                    <p class="product-desc">Alcohol Based 100ml</p>
+                    <div class="product-price">
+                        <span class="price">৳ 180</span>
+                        <span class="unit">per bottle</span>
+                    </div>
+                    <button class="add-to-cart" data-id="13" data-name="Hand Sanitizer" data-price="180">
+                        <i class="fas fa-cart-plus"></i> Add to Cart
+                    </button>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="pp.jpg" alt="Personal Care">
+                    </div>
+                    <h3 class="product-name">Antiseptic Lotion</h3>
+                    <p class="product-desc">Dettol 100ml</p>
+                    <div class="product-price">
+                        <span class="price">৳ 220</span>
+                        <span class="unit">per bottle</span>
+                    </div>
+                    <button class="add-to-cart" data-id="14" data-name="Antiseptic Lotion" data-price="220">
+                        <i class="fas fa-cart-plus"></i> Add to Cart
+                    </button>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="pp.jpg" alt="Personal Care">
+                    </div>
+                    <h3 class="product-name">Moisturizing Cream</h3>
+                    <p class="product-desc">Vaseline 50gm</p>
+                    <div class="product-price">
+                        <span class="price">৳ 150</span>
+                        <span class="unit">per jar</span>
+                    </div>
+                    <button class="add-to-cart" data-id="15" data-name="Moisturizing Cream" data-price="150">
+                        <i class="fas fa-cart-plus"></i> Add to Cart
+                    </button>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="pp.jpg" alt="Personal Care">
+                    </div>
+                    <h3 class="product-name">Sunscreen Lotion</h3>
+                    <p class="product-desc">SPF 50+ 100ml</p>
+                    <div class="product-price">
+                        <span class="price">৳ 450</span>
+                        <span class="unit">per tube</span>
+                    </div>
+                    <button class="add-to-cart" data-id="16" data-name="Sunscreen Lotion" data-price="450">
+                        <i class="fas fa-cart-plus"></i> Add to Cart
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <section class="product-section" id="dental">
+            <h2 class="section-title">
+                <i class="fas fa-tooth"></i>
+                Dental & Oral Care Products
+            </h2>
+            <div class="product-grid">
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="dp.png" alt="Dental">
+                    </div>
+                    <h3 class="product-name">Toothpaste</h3>
+                    <p class="product-desc">Sensitive Teeth 100gm</p>
+                    <div class="product-price">
+                        <span class="price">৳ 180</span>
+                        <span class="unit">per tube</span>
+                    </div>
+                    <button class="add-to-cart" data-id="17" data-name="Toothpaste" data-price="180">
+                        <i class="fas fa-cart-plus"></i> Add to Cart
+                    </button>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="dp.png" alt="Dental">
+                    </div>
+                    <h3 class="product-name">Mouthwash</h3>
+                    <p class="product-desc">Antibacterial 500ml</p>
+                    <div class="product-price">
+                        <span class="price">৳ 320</span>
+                        <span class="unit">per bottle</span>
+                    </div>
+                    <button class="add-to-cart" data-id="18" data-name="Mouthwash" data-price="320">
+                        <i class="fas fa-cart-plus"></i> Add to Cart
+                    </button>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="dp.png" alt="Dental">
+                    </div>
+                    <h3 class="product-name">Dental Floss</h3>
+                    <p class="product-desc">Mint Waxed 50m</p>
+                    <div class="product-price">
+                        <span class="price">৳ 95</span>
+                        <span class="unit">per pack</span>
+                    </div>
+                    <button class="add-to-cart" data-id="19" data-name="Dental Floss" data-price="95">
+                        <i class="fas fa-cart-plus"></i> Add to Cart
+                    </button>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="dp.png" alt="Dental">
+                    </div>
+                    <h3 class="product-name">Toothbrush</h3>
+                    <p class="product-desc">Soft Bristles Pack</p>
+                    <div class="product-price">
+                        <span class="price">৳ 120</span>
+                        <span class="unit">pack of 3</span>
+                    </div>
+                    <button class="add-to-cart" data-id="20" data-name="Toothbrush" data-price="120">
+                        <i class="fas fa-cart-plus"></i> Add to Cart
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <section class="product-section" id="diabetic">
+            <h2 class="section-title">
+                <i class="fas fa-heartbeat"></i>
+                Diabetic Care Products
+            </h2>
+            <div class="product-grid">
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="dcp.jpg" alt="Diabetic">
+                    </div>
+                    <h3 class="product-name">Glucose Meter</h3>
+                    <p class="product-desc">Digital Blood Sugar Test</p>
+                    <div class="product-price">
+                        <span class="price">৳ 1200</span>
+                        <span class="unit">per kit</span>
+                    </div>
+                    <button class="add-to-cart" data-id="21" data-name="Glucose Meter" data-price="1200">
+                        <i class="fas fa-cart-plus"></i> Add to Cart
+                    </button>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="dcp.jpg" alt="Diabetic">
+                    </div>
+                    <h3 class="product-name">Test Strips</h3>
+                    <p class="product-desc">Blood Glucose 50pcs</p>
+                    <div class="product-price">
+                        <span class="price">৳ 850</span>
+                        <span class="unit">per pack</span>
+                    </div>
+                    <button class="add-to-cart" data-id="22" data-name="Test Strips" data-price="850">
+                        <i class="fas fa-cart-plus"></i> Add to Cart
+                    </button>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="dcp.jpg" alt="Diabetic">
+                    </div>
+                    <h3 class="product-name">Insulin Syringes</h3>
+                    <p class="product-desc">1ml 100 Units 10pcs</p>
+                    <div class="product-price">
+                        <span class="price">৳ 150</span>
+                        <span class="unit">per pack</span>
+                    </div>
+                    <button class="add-to-cart" data-id="23" data-name="Insulin Syringes" data-price="150">
+                        <i class="fas fa-cart-plus"></i> Add to Cart
+                    </button>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="dcp.jpg" alt="Diabetic">
+                    </div>
+                    <h3 class="product-name">Sugar-Free Tablets</h3>
+                    <p class="product-desc">Artificial Sweetener</p>
+                    <div class="product-price">
+                        <span class="price">৳ 120</span>
+                        <span class="unit">100 tablets</span>
+                    </div>
+                    <button class="add-to-cart" data-id="24" data-name="Sugar-Free Tablets" data-price="120">
+                        <i class="fas fa-cart-plus"></i> Add to Cart
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <section class="product-section" id="supplements">
+            <h2 class="section-title">
+                <i class="fas fa-capsules"></i>
+                Supplements And Vitamins
+            </h2>
+            <div class="product-grid">
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="svp.jpg" alt="Supplements">
+                    </div>
+                    <h3 class="product-name">Vitamin C 1000mg</h3>
+                    <p class="product-desc">Immune Booster</p>
+                    <div class="product-price">
+                        <span class="price">৳ 300</span>
+                        <span class="unit">60 tablets</span>
+                    </div>
+                    <button class="add-to-cart" data-id="25" data-name="Vitamin C 1000mg" data-price="300">
+                        <i class="fas fa-cart-plus"></i> Add to Cart
+                    </button>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="svp.jpg" alt="Supplements">
+                    </div>
+                    <h3 class="product-name">Vitamin D3</h3>
+                    <p class="product-desc">2000 IU Softgels</p>
+                    <div class="product-price">
+                        <span class="price">৳ 450</span>
+                        <span class="unit">60 capsules</span>
+                    </div>
+                    <button class="add-to-cart" data-id="26" data-name="Vitamin D3" data-price="450">
+                        <i class="fas fa-cart-plus"></i> Add to Cart
+                    </button>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="svp.jpg" alt="Supplements">
+                    </div>
+                    <h3 class="product-name">Multivitamin</h3>
+                    <p class="product-desc">Complete Formula</p>
+                    <div class="product-price">
+                        <span class="price">৳ 280</span>
+                        <span class="unit">30 tablets</span>
+                    </div>
+                    <button class="add-to-cart" data-id="27" data-name="Multivitamin" data-price="280">
+                        <i class="fas fa-cart-plus"></i> Add to Cart
+                    </button>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="svp.jpg" alt="Supplements">
+                    </div>
+                    <h3 class="product-name">Calcium + Magnesium</h3>
+                    <p class="product-desc">Bone Health</p>
+                    <div class="product-price">
+                        <span class="price">৳ 380</span>
+                        <span class="unit">60 tablets</span>
+                    </div>
+                    <button class="add-to-cart" data-id="28" data-name="Calcium + Magnesium" data-price="380">
+                        <i class="fas fa-cart-plus"></i> Add to Cart
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <section class="product-section" id="baby-care">
+            <h2 class="section-title">
+                <i class="fas fa-baby"></i>
+                Baby Care Products
+            </h2>
+            <div class="product-grid">
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="bp.jpg" alt="Baby Care">
+                    </div>
+                    <h3 class="product-name">Baby Diapers</h3>
+                    <p class="product-desc">Size M 30pcs</p>
+                    <div class="product-price">
+                        <span class="price">৳ 450</span>
+                        <span class="unit">per pack</span>
+                    </div>
+                    <button class="add-to-cart" data-id="29" data-name="Baby Diapers" data-price="450">
+                        <i class="fas fa-cart-plus"></i> Add to Cart
+                    </button>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="bp.jpg" alt="Baby Care">
+                    </div>
+                    <h3 class="product-name">Baby Powder</h3>
+                    <p class="product-desc">Talc Free 200gm</p>
+                    <div class="product-price">
+                        <span class="price">৳ 180</span>
+                        <span class="unit">per bottle</span>
+                    </div>
+                    <button class="add-to-cart" data-id="30" data-name="Baby Powder" data-price="180">
+                        <i class="fas fa-cart-plus"></i> Add to Cart
+                    </button>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="bp.jpg" alt="Baby Care">
+                    </div>
+                    <h3 class="product-name">Baby Shampoo</h3>
+                    <p class="product-desc">Tear Free 200ml</p>
+                    <div class="product-price">
+                        <span class="price">৳ 220</span>
+                        <span class="unit">per bottle</span>
+                    </div>
+                    <button class="add-to-cart" data-id="31" data-name="Baby Shampoo" data-price="220">
+                        <i class="fas fa-cart-plus"></i> Add to Cart
+                    </button>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="bp.jpg" alt="Baby Care">
+                    </div>
+                    <h3 class="product-name">Baby Wipes</h3>
+                    <p class="product-desc">Hypoallergenic 80pcs</p>
+                    <div class="product-price">
+                        <span class="price">৳ 160</span>
+                        <span class="unit">per pack</span>
+                    </div>
+                    <button class="add-to-cart" data-id="32" data-name="Baby Wipes" data-price="160">
+                        <i class="fas fa-cart-plus"></i> Add to Cart
+                    </button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ===== NEW: Our Services Section ===== -->
+    <section class="services" id="services">
+        <div class="container">
+            <h2 class="section-title"><i class="fas fa-briefcase-medical"></i> Our Services</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <i class="fas fa-truck"></i>
+                    <h3>Fast Home Delivery</h3>
+                    <p>Free delivery within Dhaka city for orders above ৳500. Proper handling of medicines guaranteed.</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-prescription-bottle"></i>
+                    <h3>Prescription Support</h3>
+                    <p>Upload your prescription and our pharmacists will prepare your order with care.</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-user-md"></i>
+                    <h3>Expert Consultation</h3>
+                    <p>Talk to our registered pharmacists for guidance on medicine usage and health concerns.</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-shield-alt"></i>
+                    <h3>100% Authentic</h3>
+                    <p>We source directly from authorized distributors to ensure genuine products.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== NEW: About Us Section ===== -->
+    <section class="about" id="about">
+        <div class="container">
+            <h2 class="section-title"><i class="fas fa-info-circle"></i> About CurePharma BD</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>CurePharma BD has been serving the Dhaka community since 2015, providing authentic medicines and healthcare products with a commitment to quality and care. We understand that health is your most valuable asset, and we strive to be your trusted partner in maintaining it.</p>
+                    <p>Our team of licensed pharmacists ensures that every order is checked for accuracy and safety. We offer a wide range of prescription medicines, OTC drugs, surgical items, and personal care products – all at competitive prices.</p>
+                    <div class="about-stats">
+                        <div class="stat-item">
+                            <div class="stat-number">8+</div>
+                            <div class="stat-label">Years of Service</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">50k+</div>
+                            <div class="stat-label">Happy Customers</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">100%</div>
+                            <div class="stat-label">Authentic Products</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <img src="cp.jpg" alt="Our pharmacy team">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cart Sidebar (unchanged) -->
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h3><i class="fas fa-shopping-cart"></i> Your Cart</h3>
+            <button class="close-cart" id="closeCart">&times;</button>
+        </div>
+        <div class="cart-items" id="cartItems">
+            <div class="empty-cart">
+                <i class="fas fa-shopping-basket"></i>
+                <p>Your cart is empty</p>
+            </div>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total:</span>
+                <span class="total-price" id="totalPrice">৳ 0.00</span>
+            </div>
+            <button class="checkout-btn" id="checkoutBtn">
+                <i class="fas fa-check-circle"></i> Proceed to Checkout
+            </button>
+            <button class="continue-shopping" id="continueShopping">
+                <i class="fas fa-arrow-left"></i> Continue Shopping
+            </button>
+        </div>
+    </div>
+    <div class="cart-overlay" id="cartOverlay"></div>
+
+    <!-- Footer (unchanged) -->
+    <footer class="footer" id="contact">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3><i class="fas fa-prescription-bottle-alt"></i> CurePharma BD</h3>
+                    <p>Trusted pharmacy in Dhaka providing genuine medicines and healthcare products with professional guidance.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#products">Products</a></li>
+                        <li><a href="#prescription">Prescription Medicines</a></li>
+                        <li><a href="#otc">OTC Medicines</a></li>
+                        <li><a href="#contact">Contact Us</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <ul class="contact-info">
+                        <li><i class="fas fa-map-marker-alt"></i> Gulshan, Dhaka 1212, Bangladesh</li>
+                        <li><i class="fas fa-phone-alt"></i> +8801758742415</li>
+                        
+                        <li><i class="fas fa-envelope"></i> info@curepharmabd.com</li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Business Hours</h4>
+                    <ul class="business-hours">
+                        <li>Saturday - Thursday: <span>8:00 AM - 11:00 PM</span></li>
+                        <li>Friday: <span>3:00 PM - 11:00 PM</span></li>
+                        <li>Emergency: <span>24/7 Available</span></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2023 CurePharma BD. All rights reserved. | Designed & Developed by <a href="https://ventureit.tech/" target="_blank">Venture IT</a> </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ===== NEW: Floating WhatsApp Integration ===== -->
+    <a href="https://wa.me/8801712345678" class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+        <span>Chat with us</span>
+    </a>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
